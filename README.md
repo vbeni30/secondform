@@ -41,3 +41,13 @@ NEXT_PUBLIC_ENQUIRY_FORM_ENDPOINT=https://formspree.io/f/mqpevgow
 3. Restart `npm run dev` (or redeploy with the same variable in your host’s env settings).
 
 Without that variable, the form stays in **preview mode** (local brief only). When set, submissions POST with fields `name`, `email`, `website`, `goal`, and `message` (full brief text).
+
+## Open Graph / social preview
+
+`app/opengraph-image.tsx` generates a 1200×630 share image (paper palette, brand mark, hero line, concept browser frame). Set your production URL so link previews resolve correctly:
+
+```bash
+NEXT_PUBLIC_SITE_URL=https://yourdomain.com
+```
+
+On Vercel, `VERCEL_URL` is used automatically if `NEXT_PUBLIC_SITE_URL` is unset.

@@ -1,13 +1,30 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
+const siteTitle = "Second Form — A better next chapter for your website";
+const siteDescription =
+  "Thoughtful website redesigns for businesses ready for their next chapter. Explore a before-and-after concept from Second Form.";
+
 export const metadata: Metadata = {
-  title: "Second Form — A better next chapter for your website",
-  description:
-    "Thoughtful website redesigns for businesses ready for their next chapter. Explore a before-and-after concept from Second Form.",
+  metadataBase: getSiteUrl(),
+  title: siteTitle,
+  description: siteDescription,
   robots: { index: false, follow: false },
   icons: { icon: { url: "/assets/favicon.svg", type: "image/svg+xml" } },
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    siteName: "Second Form",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+  },
 };
 
 export const viewport: Viewport = {
