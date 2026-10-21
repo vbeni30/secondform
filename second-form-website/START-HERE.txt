@@ -1,0 +1,27 @@
+SECOND FORM — CENTRED SCROLL EXPERIENCE
+
+Extract this ZIP and open dist/index.html in your browser.
+No installation or build step is required.
+
+The browser and phone sit higher within the main viewing area.
+The process sheets expand into three separated, nearly flat reading frames.
+On narrow or short screens, each process sheet comes into focus individually.
+Use the 01 / 02 / 03 controls or continue scrolling to read all three steps.
+Chapter 07 opens directly in the expanded reading state.
+The before/after comparison opens over the film and restores your place on close.
+Read as a page opens the complete ordinary-page alternative.
+The closing chapter contains the readable enquiry form.
+The form prepares a local brief; it sends nothing.
+
+Main files:
+dist/index.html — content, scene artwork, reading controls, and comparison dialog
+dist/film.css — full-screen foundation
+dist/sections.css — art direction, responsive reading layouts, and dialog styling
+dist/film.js — continuous timeline, central framing, process focus, and dialog state
+dist/styles.css — ordinary page styling
+dist/app.js — comparison, navigation, and enquiry flow
+dist/assets — local image, fonts, and favicon
+
+The original fonts and requested copy are preserved.
+Reduced-motion settings and short landscape screens receive the ordinary page.
+Functional, geometry, and contrast checks pass; rendered-browser testing was unavailable.
