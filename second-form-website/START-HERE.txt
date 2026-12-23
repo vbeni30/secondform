@@ -1,4 +1,4 @@
-SECOND FORM — CENTRED SCROLL EXPERIENCE
+INTERNOVA LAB — CENTRED SCROLL EXPERIENCE
 
 Extract this ZIP and open dist/index.html in your browser.
 No installation or build step is required.

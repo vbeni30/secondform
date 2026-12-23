@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { BRAND_NAME } from "@/lib/brand";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
-const siteTitle = "Second Form — A better next chapter for your website";
+const siteTitle = `${BRAND_NAME} — A better next chapter for your website`;
 const siteDescription =
-  "Thoughtful website redesigns for businesses ready for their next chapter. Explore a before-and-after concept from Second Form.";
+  `Thoughtful website redesigns for businesses ready for their next chapter. Explore a before-and-after concept from ${BRAND_NAME}.`;
 
 export const metadata: Metadata = {
   metadataBase: getSiteUrl(),
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    siteName: "Second Form",
+    siteName: BRAND_NAME,
     title: siteTitle,
     description: siteDescription,
   },

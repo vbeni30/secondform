@@ -1,10 +1,10 @@
-# Second Form
+# Internova Lab
 
 A private, buildless studio website for a founding team offering website redesigns and rebuilds. Serve `dist` through Sites.
 
 ## Direction
 
-Warm paper, graphite, vermilion accents, DM Sans and Instrument Serif. The working name “Second Form” expresses a considered next chapter for an existing business. It is a placeholder, not a trademark or domain availability claim.
+Warm paper, graphite, vermilion accents, DM Sans and Instrument Serif. The working name “Internova Lab” expresses a considered next chapter for an existing business. It is a placeholder, not a trademark or domain availability claim.
 
 The hero introduces “Websites built to earn trust.” The ordinary page includes the offer, The Standard, interactive transformation, Four disciplines / One room, The Terms, and approach/enquiry. The fictional Linden & Co. concept uses an interiors image sourced from Unsplash (`photo-1600607687920-4e2a09cf159d`). No client history, testimonials, results, or performance metrics are implied.
 

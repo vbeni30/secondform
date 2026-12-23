@@ -2,8 +2,9 @@ import { ImageResponse } from "next/og";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-export const alt =
-  "Second Form — thoughtful website redesigns for your next chapter";
+import { BRAND_NAME } from "@/lib/brand";
+
+export const alt = `${BRAND_NAME} — thoughtful website redesigns for your next chapter`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -105,7 +106,7 @@ export default async function OpenGraphImage() {
                 letterSpacing: "-0.04em",
               }}
             >
-              <span>second form</span>
+              <span>{BRAND_NAME}</span>
               <span style={{ color: "#c34224" }}>.</span>
             </div>
           </div>

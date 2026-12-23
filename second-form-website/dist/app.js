@@ -147,7 +147,7 @@
     const email = document.querySelector('#email').value.trim();
     const goal = document.querySelector('#goal').value;
     const sentNote = liveEnquiry ? 'Submitted via the website enquiry form.' : 'Prepared locally. This enquiry has not been sent.';
-    brief = `WEBSITE REVIEW ENQUIRY\nSecond Form\n\nName: ${name}\nEmail: ${email}\nCurrent website: ${url}\nMain goal: ${goal}\n\nI’d like a fresh perspective on my website and to explore a redesign.\n\n${sentNote}`;
+    brief = `WEBSITE REVIEW ENQUIRY\nInternova Lab\n\nName: ${name}\nEmail: ${email}\nCurrent website: ${url}\nMain goal: ${goal}\n\nI’d like a fresh perspective on my website and to explore a redesign.\n\n${sentNote}`;
     document.querySelector('#brief-preview').textContent = brief;
 
     if (!liveEnquiry) {
@@ -162,7 +162,7 @@
       payload.set('website', url);
       payload.set('message', brief);
       payload.set('_replyto', email);
-      payload.set('_subject', 'Second Form — website review enquiry');
+      payload.set('_subject', 'Internova Lab — website review enquiry');
       const response = await fetch(endpoint, {
         method: 'POST',
         headers: { Accept: 'application/json' },
@@ -209,7 +209,7 @@
     const objectUrl = URL.createObjectURL(new Blob([brief], { type: 'text/plain;charset=utf-8' }));
     const link = document.createElement('a');
     link.href = objectUrl;
-    link.download = 'second-form-website-enquiry.txt';
+    link.download = 'internova-lab-website-enquiry.txt';
     document.body.append(link);
     link.click();
     link.remove();

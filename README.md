@@ -1,6 +1,6 @@
-# Second Form (Next.js)
+# Internova Lab (Next.js)
 
-The Second Form studio site, migrated to [Next.js](https://nextjs.org/) while keeping the original HTML, CSS, and JavaScript (including the scroll film and animations).
+The Internova Lab studio site, migrated to [Next.js](https://nextjs.org/) while keeping the original HTML, CSS, and JavaScript (including the scroll film and animations).
 
 ## Run locally
 
